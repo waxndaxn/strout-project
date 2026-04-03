@@ -1,0 +1,14 @@
+{
+  "name": "strout-project",
+  "version": "0.1.0",
+  "description": "Cast. Catch. Earn. — Blockchain fishing rewards dApp",
+  "private": true,
+  "scripts": {
+    "compile": "cd contracts && npx hardhat compile",
+    "test": "cd contracts && npx hardhat test",
+    "deploy:testnet": "cd contracts && npx hardhat run scripts/deploy.js --network testnet",
+    "frontend": "cd frontend && npm run dev"
+  },
+  "keywords": ["blockchain", "fishing", "dapp", "web3", "solidity"],
+  "license": "MIT"
+}
